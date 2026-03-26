@@ -1,0 +1,110 @@
+ <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .calculator {
+      background: #222;
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+      width: 100%;
+      max-width: 360px;
+    }
+
+    .display {
+      background: #000;
+      color: #fff;
+      font-size: 2.8rem;
+      text-align: right;
+      padding: 24px 20px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+      min-height: 80px;
+      overflow: hidden;
+      white-space: nowrap;
+      font-family: 'Courier New', Courier, monospace;
+      border: 2px solid #444;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    button {
+      height: 78px;
+      font-size: 1.7rem;
+      border: none;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+      font-weight: 500;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+    }
+
+    .number {
+      background: #333;
+      color: white;
+    }
+
+    .number:active {
+      background: #444;
+    }
+
+    .operator {
+      background: #ff9500;
+      color: white;
+      font-size: 2rem;
+    }
+
+    .operator:active {
+      background: #ffb347;
+    }
+
+    .equals {
+      background: #28a745;
+      color: white;
+      grid-row: span 2;
+      font-size: 2.2rem;
+    }
+
+    .equals:active {
+      background: #34d058;
+    }
+
+    .clear {
+      background: #dc3545;
+      color: white;
+      grid-column: span 2;
+    }
+
+    .clear:active {
+      background: #e4606d;
+    }
+
+    .zero {
+      grid-column: span 2;
+    }
+
+    .decimal {
+      font-size: 2.4rem;
+    }
+  </style>
